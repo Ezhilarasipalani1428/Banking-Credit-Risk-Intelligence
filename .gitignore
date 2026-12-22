@@ -23,3 +23,5 @@ project_structure.txt
 # Keep Tableau exported data
 !tableau_data/
 !tableau_data/*.csv
+
+banking_backup.sql
