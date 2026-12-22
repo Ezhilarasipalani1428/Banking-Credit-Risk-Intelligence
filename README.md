@@ -31,7 +31,7 @@ Banking-Credit-Risk-Intelligence/
 │   └── utils/
 │
 ├── notebooks/
-│   ├── 01_Banking_Data_Generation_Clean.ipynb
+│   ├── 01_Banking_Data_Generation.ipynb
 │   └── models/
 │
 ├── reports/
@@ -39,8 +39,8 @@ Banking-Credit-Risk-Intelligence/
 ├── sql/
 ├── tableau_data/
 │
-├── Banking_Credit_Risk_Dashboard.twb
-├── Banking_Credit_Risk_Dashboard_Final.twb
+├── Banking_Credit_Risk_Dashboard_Final_v2.twb
+├── requirements.txt
 └── README.md
 ```
 
@@ -85,12 +85,14 @@ cd Banking-Credit-Risk-Intelligence
 
 ```bash
 python -m venv venv
-venv\\Scripts\\activate
+venv\Scripts\activate
 ```
 
 **3. Install dependencies**
 
-Install the required Python packages: Streamlit, Pandas, NumPy, Scikit-learn, XGBoost, MLflow and MySQL Connector/Python.
+```bash
+pip install -r requirements.txt
+```
 
 **4. Configure MySQL**
 
