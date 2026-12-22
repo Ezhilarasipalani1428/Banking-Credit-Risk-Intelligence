@@ -50,33 +50,13 @@ Banking-Credit-Risk-Intelligence/
 
 │   ├── pages/
 
-│   │   ├── 1\_Loan\_Default\_Prediction.py
-
-│   │   ├── 2\_Customer\_Churn\_Prediction.py
-
-│   │   ├── 3\_Model\_Information.py
-
-│   │   └── 4\_Overview\_Dashboard.py
-
 │   └── utils/
-
-│       ├── database.py
-
-│       └── model\_loader.py
-
-│
-
-├── data/
-
-│   ├── raw/
-
-│   └── processed/
 
 │
 
 ├── notebooks/
 
-│   ├── 01\_Banking\_Data\_Generation.ipynb
+│   ├── 01\_Banking\_Data\_Generation\_Clean.ipynb
 
 │   └── models/
 
@@ -84,23 +64,17 @@ Banking-Credit-Risk-Intelligence/
 
 ├── reports/
 
-│   └── Banking\_Data\_Validation.xlsx
-
-│
-
 ├── screenshots/
 
 ├── sql/
 
-│   ├── schema.sql
-
-│   └── constraints.sql
+├── tableau\_data/
 
 │
 
-├── tableau\_data/
+├── Banking\_Credit\_Risk\_Dashboard.twb
 
-├── Banking\_Credit\_Risk\_Dashboard\_Final\_v2.twb
+├── Banking\_Credit\_Risk\_Dashboard\_Final.twb
 
 └── README.md
 
@@ -196,11 +170,11 @@ venv\\Scripts\\activate
 
 
 
-\*\*3. Install the project dependencies\*\*
+\*\*3. Install dependencies\*\*
 
 
 
-Install the Python packages used by the project: Streamlit, Pandas, NumPy, Scikit-learn, XGBoost, MLflow and MySQL Connector/Python.
+Install the required Python packages: Streamlit, Pandas, NumPy, Scikit-learn, XGBoost, MLflow and MySQL Connector/Python.
 
 
 
@@ -208,7 +182,7 @@ Install the Python packages used by the project: Streamlit, Pandas, NumPy, Sciki
 
 
 
-Create the database and tables using the SQL files in the `sql/` folder. Configure your local database connection and credentials in the application's configuration.
+Create the database and tables using the SQL files in the `sql/` folder. Configure your local database connection and credentials.
 
 
 
