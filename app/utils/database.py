@@ -1,15 +1,19 @@
-﻿import streamlit as st
+﻿
+import streamlit as st
 import mysql.connector
 
 
 def get_db_connection():
-    """Create and return a MySQL database connection."""
+    """Create and return a secure MySQL-compatible database connection."""
 
     return mysql.connector.connect(
         host=st.secrets["mysql"]["host"],
+        port=st.secrets["mysql"]["port"],
         user=st.secrets["mysql"]["user"],
         password=st.secrets["mysql"]["password"],
-        database=st.secrets["mysql"]["database"]
+        database=st.secrets["mysql"]["database"],
+        ssl_ca=st.secrets["mysql"]["ssl_ca"],
+        ssl_verify_cert=True
     )
 
 
