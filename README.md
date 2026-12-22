@@ -2,6 +2,10 @@
 
 A banking analytics project that combines machine learning, Streamlit dashboards, MySQL and Tableau to explore loan default risk and customer churn.
 
+## Live Application
+
+[Open Banking Credit Risk Intelligence](https://banking-credit-risk-intelligence.streamlit.app/)
+
 ## Features
 
 - **Loan Default Prediction** using XGBoost.
@@ -81,7 +85,7 @@ cd Banking-Credit-Risk-Intelligence
 
 ```bash
 python -m venv venv
-venv\Scripts\activate
+venv\\Scripts\\activate
 ```
 
 **3. Install dependencies**
