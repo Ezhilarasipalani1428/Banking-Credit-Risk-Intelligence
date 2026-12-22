@@ -8,9 +8,56 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📊 Banking Overview Dashboard")
-st.caption("Banking Analytics and Intelligence")
-st.divider()
+# ---------------- VISUAL STYLING ----------------
+
+st.html("""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700&display=swap');
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 80% 5%, rgba(46,66,91,.22), transparent 38%),
+        radial-gradient(ellipse at 5% 60%, rgba(112,91,57,.08), transparent 35%),
+        #0b1019;
+    color: #f2f1ed;
+    font-family: 'DM Sans', sans-serif;
+}
+header[data-testid="stHeader"] { background: transparent; }
+[data-testid="stSidebar"] { background: #0e1621; border-right: 1px solid rgba(190,174,139,.17); }
+[data-testid="stSidebar"] * { color: #dce1e7; }
+.block-container { max-width: 1450px; padding-top: 2.5rem; padding-bottom: 4rem; }
+
+.stApp h2, .stApp h3 { color: #f2f1ed; font-family: 'Manrope', sans-serif; }
+.stMarkdown p, .stMarkdown strong, div[data-testid="stSelectbox"] label p { color: #e1cea4; }
+
+div[data-testid="stMetric"] {
+    background: linear-gradient(145deg,#172332,#111b28);
+    border: 1px solid rgba(190,174,139,.17);
+    border-radius: 12px;
+    padding: 20px;
+}
+div[data-testid="stMetricLabel"] p { color: #99a7b8; }
+div[data-testid="stMetricValue"] { color: #f2f1ed; font-family: 'Manrope', sans-serif; font-size: clamp(18px,1.8vw,29px); }
+
+.page-hero {
+    padding: 48px 50px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(190,174,139,.17);
+    border-radius: 18px;
+    background: linear-gradient(110deg,#182638,#111c2a 55%,#172435);
+}
+.page-hero small { color: #e1cea4; font-weight: 700; letter-spacing: 3px; }
+.page-hero h1 { color: #f2f1ed; font-family: 'Manrope', sans-serif; font-size: clamp(36px,4vw,52px); line-height: 1.15; }
+.page-hero h1 span { color: #e1cea4; }
+.page-hero p { color: #aeb9c7; font-size: 14px; }
+</style>
+
+<div class="page-hero">
+    <small>BANKING · ANALYTICS · INTELLIGENCE</small>
+    <h1>Banking Overview<br><span>Dashboard.</span></h1>
+    <p>Banking Analytics and Intelligence</p>
+</div>
+""")
 
 
 def fetch_data(query, params=None):
@@ -237,7 +284,6 @@ with col2:
 st.divider()
 
 
-
 # ---------------- CUSTOMER SEGMENTATION ----------------
 
 st.divider()
@@ -330,8 +376,6 @@ st.bar_chart(
 )
 
 
-
-
 # ---------------- LOAN RISK ANALYSIS ----------------
 
 st.divider()
@@ -410,9 +454,6 @@ with col2:
     st.bar_chart(exposure_risk.set_index("default_status"), y="exposure_crore")
 
 
-
-
-
 # ---------------- DELINQUENCY ANALYSIS ----------------
 
 st.divider()
@@ -483,9 +524,6 @@ st.bar_chart(
     missed_by_type.set_index("loan_type"),
     y="missed_payment_percentage"
 )
-
-
-
 
 
 # CUSTOMER RISK SEGMENTATION
@@ -589,7 +627,3 @@ col2.metric(
     "High-Risk Loan Exposure",
     f"INR {high_risk['loan_exposure'].sum() / 10000000:.2f} Cr"
 )
-
-
-
-

@@ -10,3 +10,16 @@ mlflow.db
 mlruns/
 *.log
 ~*.twbr
+# Sensitive and generated data
+data/raw/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary dashboard files
+customer_risk_section.txt
+project_structure.txt
+
+# Keep Tableau exported data
+!tableau_data/
+!tableau_data/*.csv
