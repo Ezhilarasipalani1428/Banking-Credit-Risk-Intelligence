@@ -18,15 +18,7 @@ A banking analytics project that combines machine learning, Streamlit dashboards
 
 ## Tech Stack
 
-  · Python
-  · MySQL 
-  · Pandas 
-  · NumPy
-  · Scikit-learn
-  · XGBoost 
-  · MLflow 
-  · Streamlit 
-  · Tableau
+Python · MySQL · Pandas · NumPy · Scikit-learn · XGBoost · MLflow · Streamlit · Tableau
 
 ## Project Structure
 
